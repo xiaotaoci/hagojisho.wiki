@@ -1,0 +1,1 @@
+![破语辞书](https://github.com/xiaotaoci/hagojisho/blob/master/img/home.png)
